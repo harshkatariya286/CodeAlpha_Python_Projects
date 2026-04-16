@@ -1,4 +1,4 @@
-# Python Internship Projects
+# Python Internship Projects (CodeAlpha)
 
 This repository contains the projects I completed during my Python internship.
 
